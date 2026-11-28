@@ -8,6 +8,12 @@ A Home Assistant Lovelace custom card for displaying vehicle status. Works with 
 
 ![Vehicle Card Screenshot](screenshot.jpg)
 
+### 🎬 Demo video (36 s)
+
+<a href="docs/media/vehicle-card-demo.mp4"><img src="docs/media/vehicle-card-demo-cover.jpg" alt="Vehicle Card demo video – click to play" width="270"></a>
+
+*Click the image to play. Demo values; backgrounds AI-generated (FLUX/LTX) – the card itself is the real `vehicle-card.js`.*
+
 📖 Mehr Hintergrund, Screenshots und FAQ im Blogartikel: [Vehicle Card für Home Assistant auf itrend24.de](https://itrend24.de/vehicle-card-home-assistant/)
 
 ## Features

@@ -122,6 +122,8 @@ Shown inside the battery tile. Adapts to your entity type:
 
 Die Karte ist kostenlos und bleibt es. Wenn sie dir gefällt und du mich unterstützen möchtest, freue ich mich über einen Kaffee: [paypal.me/itrend24](https://www.paypal.me/itrend24)
 
+Vom selben Autor: [iTrend Player](https://player.itrend24.de/en/?utm_source=github&utm_medium=readme&utm_campaign=vehicle-card), ein IPTV-Player für Fire TV und Android TV, auch mit Home-Assistant-Integration.
+
 ## License
 
 MIT
